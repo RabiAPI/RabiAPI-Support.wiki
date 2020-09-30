@@ -6,4 +6,4 @@
   * [为Jax-RS项目生成文档]()
   * [为 Swagger 2.0 项目生成文档]()
   * [为枚举类型生成文档]()
-  * [控制参数是否必填]()
+  * [标注请求参数是否必填](https://github.com/RabiAPI/RabiAPI-Support/wiki/%E5%A6%82%E4%BD%95%E6%A0%87%E6%B3%A8%E5%AD%97%E6%AE%B5%E4%B8%BA%E3%80%8E%E6%98%AF%E5%90%A6%E5%BF%85%E5%A1%AB%E3%80%8F)
