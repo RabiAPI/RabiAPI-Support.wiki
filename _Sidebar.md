@@ -1,7 +1,7 @@
 * 使用指南
   * [界面UI说明]()
   * [如何添加项目]()
-  * [为RPC项目生成文档]()
+  * [为RPC项目生成文档](https://github.com/RabiAPI/RabiAPI-Support/wiki/%E4%B8%BARPC%E9%A1%B9%E7%9B%AE%E7%94%9F%E6%88%90%E6%96%87%E6%A1%A3)
   * [为Spring Boot项目生成文档]()
   * [为Jax-RS项目生成文档]()
   * [为 Swagger 2.0 项目生成文档]()
