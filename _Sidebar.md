@@ -1,5 +1,5 @@
 * 使用指南
-  * [界面UI说明]()
+  * [界面UI说明](https://github.com/RabiAPI/RabiAPI-Support/wiki/UI%E7%95%8C%E9%9D%A2%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
   * [如何添加项目]()
   * [为RPC项目生成文档](https://github.com/RabiAPI/RabiAPI-Support/wiki/%E4%B8%BARPC%E9%A1%B9%E7%9B%AE%E7%94%9F%E6%88%90%E6%96%87%E6%A1%A3)
   * [为Spring Boot项目生成文档]()
