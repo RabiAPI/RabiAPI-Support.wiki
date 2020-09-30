@@ -1,3 +1,18 @@
 ## 介绍 RabiAPI 主界面的基本功能
 
-<p align='center'><img width="1920" height="1080" src="/previews/UI_Explanation.png"></p>
+###
+
+<img width="960" height="540" src="https://github.com/RabiAPI/RabiAPI-Support/blob/master/previews/UI_Explanation.png">
+
+###
+
+1. 本地项目仓库，用于添加本地Java项目。 
+2. 模块切换菜单，可以切换项目中的不同模块，**存在API的模块才会显示**
+3. 接口类型切换菜单，可以切换查看接口或结构体列表
+4. 搜索接口，支持通过服务名称、服务注释、方法名称、方法注释搜索
+5. 项目切换菜单
+6. 项目添加按钮，点击后选择你的Java项目文件夹，**注意要选择根目录**
+7. 分支切换菜单，如果是Git项目可以直接添加和切换本地分支
+8. 刷新当前项目，Git项目刷新前请确保已提交更改，或已执行过`git pull`命令，保证分支内容是最新的
+9. 批量导出接口菜单，批量导出整个服务中的接口到其它格式
+10. 导出单个接口菜单，点击菜单按钮切换导出类型
